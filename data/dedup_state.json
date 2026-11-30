@@ -27,7 +27,7 @@
     },
     "evt:5932897801e3": {
       "first_seen_week": "2026-W40",
-      "last_seen_week": "2026-W41",
+      "last_seen_week": "2026-W49",
       "title": "Data Centers"
     },
     "evt:fe1c9e0469f7": {
@@ -122,7 +122,7 @@
     },
     "evt:9685533d7750": {
       "first_seen_week": "2026-W40",
-      "last_seen_week": "2026-W40",
+      "last_seen_week": "2026-W49",
       "title": "Win Semiconductors Corp (3105)"
     },
     "evt:5ffee0680e9c": {
@@ -347,7 +347,7 @@
     },
     "evt:e63dedba4784": {
       "first_seen_week": "2026-W42",
-      "last_seen_week": "2026-W42",
+      "last_seen_week": "2026-W49",
       "title": "List of Semiconductor Stocks in India"
     },
     "evt:46d0cd024f57": {
@@ -1309,6 +1309,156 @@
       "first_seen_week": "2026-W48",
       "last_seen_week": "2026-W48",
       "title": "A 1974 BMW 3.0 CSi Traded Its Factory Six for a 3.5L S38 Stroker, and It's Live..."
+    },
+    "evt:11c5e42be248": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "TSMC Kumamoto Fab 2: Construction Site Radar Reflection 4.8 Times Winter Levels | Construction Progress"
+    },
+    "evt:c149c23721a9": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "5 Most Oversold Semiconductor Stocks to Buy for 2027"
+    },
+    "evt:748e19c8f6b1": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Edge AI Opens Opportunities for Asia's Semiconductor Industry"
+    },
+    "evt:dd823c310f3e": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "10 Most Oversold Semiconductor Stocks to Buy for 2027"
+    },
+    "evt:da5a196e9fa6": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "BluGlass Develops GaN Photonic-Crystal Surface-Emitting Lasers - Converge Digest"
+    },
+    "evt:525296dad942": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Ericsson and Altair Complete First eRedCap Connection - Converge Digest"
+    },
+    "evt:8d54f2c0ee71": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "TrendForce Warns AI-Grade MLCC Shortage Will Last Into 2027"
+    },
+    "evt:1dad7867d0c9": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Semiconductor industry races to eliminate defects as HBM prices surge"
+    },
+    "evt:67611cb0bdf0": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "TrendForce reports widening MLCC demand gap as AI orders rise"
+    },
+    "evt:b121ffca679e": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Semiconductor Sales Will Soar to $2.6 Trillion in 2027. Buy This Top Stock..."
+    },
+    "evt:b73a43aaf445": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Huawei Brings Ascend 950PR and 950DT AI Accelerators to South Korea"
+    },
+    "evt:4eec3a484c92": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Ransomware Can’t Touch Its Backups. Is Rubrik (RBRK) a Top Data Storage Stock?"
+    },
+    "evt:636ef7792438": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "MediaTek Says Its 2027 Flagship Chip Is Still on Track Amid Dimensity 9700 Reports"
+    },
+    "evt:87cbf04b0276": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Asian stocks roar back as Jensen Huang's Nvidia return reignites the AI trade"
+    },
+    "evt:74da3debce22": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Asian Stocks Rise as Chips Fuel Tech Rally"
+    },
+    "evt:48aad7b90b5d": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "NVIDIA's CEO Return Boosts Asian Semiconductor Stocks"
+    },
+    "evt:2c559dc70255": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Samsung, SK hynix veterans warn: block China at the memory technology inflection point"
+    },
+    "evt:e2353d11b20e": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "AI boom profits concentrated in few firms, Bank of Korea warns of sharp correction risk"
+    },
+    "evt:508f463997bf": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "China's CXMT to unveil next-generation DRAM chip alongside South Korea's SK hynix"
+    },
+    "evt:cdc3b865ed3d": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Broadcom in focus as Morgan Stanley names it top semiconductor pick"
+    },
+    "evt:40d098ec48ea": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "【Investing 】Why Did the Nikkei Average Crash in November? | Analyzing the Structure of AI & Semiconductor Sell-offs, Higher-for-Longer Interest Rates, and Capital ..."
+    },
+    "evt:49c71e3f3abd": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "芯源微：股东科创半导体ETF华夏持股比例增至6.14%"
+    },
+    "evt:81b8cdd96d62": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "海南打造新时代对外开放重要门户（活力中国调研行）"
+    },
+    "evt:da9db872d35a": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "日本政府拟修改法律将国内通信纳入监控对象"
+    },
+    "evt:04d30dac8e08": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "日本连续两年涨价食品超2万种"
+    },
+    "evt:b1831bc353cd": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "What iShares PHLX SOX Semi (SOXX) Sold: AMD Leads on Nov. 24"
+    },
+    "evt:fc79ee27a353": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "...If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Semiconductor..."
+    },
+    "evt:db9aa3a623ac": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "What Taiwan Can Teach America About Building a Chip Industry"
+    },
+    "evt:fa1d6dabadb2": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Japan is packing chipmaking labs into trucks — mobileFab set to travel the count..."
+    },
+    "evt:d33619a5a73d": {
+      "first_seen_week": "2026-W49",
+      "last_seen_week": "2026-W49",
+      "title": "Bull of the Day: Celestica (CLS)"
     }
   }
 }
