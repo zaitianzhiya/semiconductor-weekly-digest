@@ -172,7 +172,7 @@
     },
     "evt:2e915d8bcf83": {
       "first_seen_week": "2026-W41",
-      "last_seen_week": "2026-W41",
+      "last_seen_week": "2026-W50",
       "title": "ON Semiconductor Corporation (ON)"
     },
     "evt:47c2d4fc9c02": {
@@ -187,7 +187,7 @@
     },
     "evt:54a68c3e03ef": {
       "first_seen_week": "2026-W41",
-      "last_seen_week": "2026-W41",
+      "last_seen_week": "2026-W50",
       "title": "Navitas Semiconductor Corporation (NVTS)"
     },
     "evt:9c8fdaa3a202": {
@@ -867,7 +867,7 @@
     },
     "evt:6c0e118fb51c": {
       "first_seen_week": "2026-W45",
-      "last_seen_week": "2026-W45",
+      "last_seen_week": "2026-W50",
       "title": "PHLX Semiconductor (^SOX)"
     },
     "evt:95d7367de8d7": {
@@ -987,7 +987,7 @@
     },
     "evt:ec63832c72d7": {
       "first_seen_week": "2026-W46",
-      "last_seen_week": "2026-W46",
+      "last_seen_week": "2026-W50",
       "title": "NYSE Semiconductor Index (^ICESEMI)"
     },
     "evt:2d2645e7ec66": {
@@ -1459,6 +1459,126 @@
       "first_seen_week": "2026-W49",
       "last_seen_week": "2026-W49",
       "title": "Bull of the Day: Celestica (CLS)"
+    },
+    "evt:ee9d4aa132f0": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "[Memo] Global Semiconductor Market to Reach \"$2.6 Trillion\" in 2027, with Memory Alone at \"$1.5 Trillion\" — Even as the Japanese Market Expands to \"15 Trillion Yen,\" Its ..."
+    },
+    "evt:5ff62f787e84": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "The year in semiconductors"
+    },
+    "evt:22e41ed86afa": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "2027 Semiconductor Predictions: Complexity, AI, and Human Ingenuity"
+    },
+    "evt:9cc68c4c14e3": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Micron vs. Taiwan Semiconductor: The Capex Supercycle Is Big Enough for Both. He..."
+    },
+    "evt:732ecac7e0f7": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "[Global Semiconductor Market Continues to Grow]"
+    },
+    "evt:b1451d4455fd": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "VanEck Semiconductor UCITS ETF"
+    },
+    "evt:9e715023dea9": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "South Korea exceeded $1T export mark driven by semiconductors | FXStreet"
+    },
+    "evt:ca0d65ee89c9": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Asian Stocks Mixed as AI Jitters Linger, Fed Awaited — Update"
+    },
+    "evt:2c88ab18ae40": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US"
+    },
+    "evt:37f655157003": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Piața de memorii la final de 2026: profituri record, dar bursa anticipează deja sfârșitul ciclului"
+    },
+    "evt:64c28d0a5507": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Samsung, SK hynix to pay more for memory substrates as AI demand grows"
+    },
+    "evt:2ebc6939dd0d": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Stock market today: Dow falls, megacaps shine; Anthropic skids amid this Dario Amodei warning (live coverage)"
+    },
+    "evt:2aae9a811de6": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "2026年光彩沂蒙暨民营企业家创新能力素质提升培训班在合肥举办"
+    },
+    "evt:4dc0731ed789": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "青春智汇北岸，科创落地生金"
+    },
+    "evt:a59ee7d209f6": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "东方财富Choice数据"
+    },
+    "evt:d0278cd1b7d8": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "奇瑞在越南合资建厂投产，加码东南亚本地化"
+    },
+    "evt:d7892be3d26e": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "从英伟达风波看到的AI泡沫盲点"
+    },
+    "evt:54590ac9cbd1": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "ON Semiconductor Corporation (ON) Presents at 30th Annual UBS Global Technology..."
+    },
+    "evt:c882d5722043": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "ON Semiconductor Corp UBS Global Technology and AI Conference Transcript"
+    },
+    "evt:f6970e78e7f5": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "ON Semi Stock What Changed After Two EV System Partnerships"
+    },
+    "evt:c068de7d9da2": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "5 Stocks to Boost Your Portfolio on Robust Jump in Semiconductor Sales"
+    },
+    "evt:0840c7c46023": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Termómetro del sector de los semiconductores octubre-noviembre 2026"
+    },
+    "evt:64a5af1551f0": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "[Le marché mondial des semi-conducteurs poursuit sa croissance]"
+    },
+    "evt:14472d338e46": {
+      "first_seen_week": "2026-W50",
+      "last_seen_week": "2026-W50",
+      "title": "Fujifilm Begins Sample Production of Film-Type Polyimide for Advanced Packaging"
     }
   }
 }
