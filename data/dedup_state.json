@@ -187,12 +187,12 @@
     },
     "evt:54a68c3e03ef": {
       "first_seen_week": "2026-W41",
-      "last_seen_week": "2026-W50",
+      "last_seen_week": "2026-W51",
       "title": "Navitas Semiconductor Corporation (NVTS)"
     },
     "evt:9c8fdaa3a202": {
       "first_seen_week": "2026-W41",
-      "last_seen_week": "2026-W45",
+      "last_seen_week": "2026-W51",
       "title": "ON Semiconductor Corporation (ON)"
     },
     "evt:ba8ec3e52668": {
@@ -877,7 +877,7 @@
     },
     "evt:d4d3030f46fb": {
       "first_seen_week": "2026-W45",
-      "last_seen_week": "2026-W45",
+      "last_seen_week": "2026-W51",
       "title": "Invesco PHLX Semiconductor ETF (SOXQ)"
     },
     "evt:8a706cbd4cd1": {
@@ -972,7 +972,7 @@
     },
     "evt:74a7ef7a3be5": {
       "first_seen_week": "2026-W46",
-      "last_seen_week": "2026-W46",
+      "last_seen_week": "2026-W51",
       "title": "VanEck Semiconductor ETF (SMH)"
     },
     "evt:a96c9f220a44": {
@@ -1177,7 +1177,7 @@
     },
     "evt:933877700917": {
       "first_seen_week": "2026-W47",
-      "last_seen_week": "2026-W48",
+      "last_seen_week": "2026-W51",
       "title": "11-17 ZEW经济预期指数:德国 高"
     },
     "evt:f2f5bf0331ef": {
@@ -1487,7 +1487,7 @@
     },
     "evt:b1451d4455fd": {
       "first_seen_week": "2026-W50",
-      "last_seen_week": "2026-W50",
+      "last_seen_week": "2026-W51",
       "title": "VanEck Semiconductor UCITS ETF"
     },
     "evt:9e715023dea9": {
@@ -1579,6 +1579,126 @@
       "first_seen_week": "2026-W50",
       "last_seen_week": "2026-W50",
       "title": "Fujifilm Begins Sample Production of Film-Type Polyimide for Advanced Packaging"
+    },
+    "evt:c292a1f8be52": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "From Semiconductor Wafers to Physical AI: Inside Infineon at electronica 2026"
+    },
+    "evt:5d49fb47825f": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Beyond Next Ventures, VeeVault, and Vee Technologies join hands to boost India's semiconductor ecosystem"
+    },
+    "evt:d61206cf6c96": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Altera Named Most Respected Private Semiconductor Company at 2026 GSA Awards"
+    },
+    "evt:59292b196847": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "How is Nvidia changing its international business in the wake of scandal?"
+    },
+    "evt:16acce43cc47": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "ESP32-S3 Turns a $50 Amazon Hotplate Into a Reflow Station With Real Solder Profiles"
+    },
+    "evt:6d63b3833a89": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Best Semiconductor Stocks"
+    },
+    "evt:6da44a5a9651": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Samsung 840 EVO 500 GB"
+    },
+    "evt:d813180adfcf": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Samsung 950 PRO 512 GB"
+    },
+    "evt:a6b935447708": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Semiconductor Supply Chain Reshaping: Precision Logistics Is Key to Resilience"
+    },
+    "evt:f0ec341037b2": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "SK Hynix to build first semiconductor facility in Japan"
+    },
+    "evt:3310db196e33": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "SK Hynix to build semiconductor facility in Japan, Nikkei reports"
+    },
+    "evt:89a8bcc12783": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Aktuelle News von AFX News"
+    },
+    "evt:af7061986299": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Korea Fell 4% Today. SK Hynix Is 60% Below Its High in a Record Quarter"
+    },
+    "evt:96e854949056": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "SK Hynix Reportedly Plans a Chip Plant in Ohio. Here's My Take on Micron Stock Now."
+    },
+    "evt:d722ed080982": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Margin Debt's Record Fall Was a Rotation, Not a Retreat"
+    },
+    "evt:ec0d8e778317": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "美股讯号 | 英伟达跌超3%创年内新低，半导体行业承压 ｜#美股资讯# #英伟达# #股价波动#"
+    },
+    "evt:e9b4491e518e": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "美股讯号 | 英伟达跌超3%创年内新低，市场情绪低迷 ｜#美股资讯# #英伟达# #股价波动#"
+    },
+    "evt:22096571df5d": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "集微时评｜Rapidus DREAM 启示：数字孪生能否改写先进制程的竞争逻辑"
+    },
+    "evt:a59cdb30c3f2": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "长鑫崛起让美光再次看到3年前的噩梦？"
+    },
+    "evt:13d64d2a4ab5": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "U.S. expands export controls on semiconductors, quantum computing; adds backside power delivery technology"
+    },
+    "evt:4c0c42cdb1b6": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Semiconductors make up more than half of South Korea's exports"
+    },
+    "evt:6ce64b0e524b": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "SK하이닉스, 日 미야기 후공정 공장 추진 보도"
+    },
+    "evt:57f9bb6cb18b": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectures (USC, Stanford, Yale)"
+    },
+    "evt:6ef0fc51c8cb": {
+      "first_seen_week": "2026-W51",
+      "last_seen_week": "2026-W51",
+      "title": "AMD Shakes Up Its Leadership in the Middle of the AI Chip Race"
     }
   }
 }
