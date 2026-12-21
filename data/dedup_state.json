@@ -1487,7 +1487,7 @@
     },
     "evt:b1451d4455fd": {
       "first_seen_week": "2026-W50",
-      "last_seen_week": "2026-W51",
+      "last_seen_week": "2026-W52",
       "title": "VanEck Semiconductor UCITS ETF"
     },
     "evt:9e715023dea9": {
@@ -1607,7 +1607,7 @@
     },
     "evt:6d63b3833a89": {
       "first_seen_week": "2026-W51",
-      "last_seen_week": "2026-W51",
+      "last_seen_week": "2026-W52",
       "title": "Best Semiconductor Stocks"
     },
     "evt:6da44a5a9651": {
@@ -1699,6 +1699,151 @@
       "first_seen_week": "2026-W51",
       "last_seen_week": "2026-W51",
       "title": "AMD Shakes Up Its Leadership in the Middle of the AI Chip Race"
+    },
+    "evt:53df67c402ae": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "Converge Digest — AI Infrastructure, Optical & Data Center News"
+    },
+    "evt:6ef8a519e2eb": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "Navitas Commits Up to $100M to Expand U.S. SiC Manufacturing - Converge Digest"
+    },
+    "evt:61433cab8cf0": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "Stock Futures in Rally-Mode as Semiconductors Bounce Back - Schaeffer's..."
+    },
+    "evt:f2641997f56c": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "Thread Group unveils sub-GHz mesh networking standard for commercial IoT"
+    },
+    "evt:298333031bea": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "Advance Your Career"
+    },
+    "evt:f7ec5f2c2901": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "Beyond GPUs in the Zettascale Era — AI-assisted software, CPUs, and specialized accelerators challenge Nvidia's dominance"
+    },
+    "evt:688ad995b5c9": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "Taiwan Semiconductor Is 35% Below Its High. Cathie Wood Just Bought $11 Million..."
+    },
+    "evt:b528e5d0df13": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "BE Semiconductor Industries NV"
+    },
+    "evt:99769945ab23": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "[Asian Stock Markets Summary]Markets Rally Despite U.S. Semiconductor Export Control Concerns, Policy Hopes"
+    },
+    "evt:6f414a000ea1": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "Samsung and SK hynix plan 90 billion USD chip investment surge amid rising memory demand"
+    },
+    "evt:d365a793c184": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "Stocks Edge Higher on Tech Stock Strength"
+    },
+    "evt:8d3c5d55cb63": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "欧洲企业风投的价值本原与实践困境 | 欧洲观察"
+    },
+    "evt:d4a6ed05c3c6": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "晶合集成目标价涨幅超87%；沪电股份评级被调低｜券商评级观察"
+    },
+    "evt:287fff763d4c": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "百度加入芯片上市热潮，昆仑芯能否走好自己的“芯片长跑”？"
+    },
+    "evt:919d8274d8a0": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "实现芯片设计验证自动化，提升开发效率10倍以上，「智维创芯」完成数千万元天使轮融资｜36氪首发"
+    },
+    "evt:e73bfea7cb21": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "模拟芯片自给率 38.6%，高端车规级国产化率却不足 10%：富芯半导体用浙江首条 12 英寸产线，抢产能缺口里的战略窗口"
+    },
+    "evt:1ca6996cc622": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "豆包工作、WorkBuddy、千问办公同题竞争：模型隐入后台，入口走向前台"
+    },
+    "evt:44c05c4b2b34": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "全球人工智能立法动态与治理趋势：2026年政策全景扫描"
+    },
+    "evt:24c5f653700f": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "三家日企被美国列入禁运清单，涉AI半导体转卖"
+    },
+    "evt:d66b98433463": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "赛晶半导体斩获2026行家极光奖两项重磅大奖"
+    },
+    "evt:c3f9366900f3": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "自主可控逻辑再起，科创芯片设计ETF易方达涨1.67%"
+    },
+    "evt:53c2a872b55c": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "Trade Surplus Paradox: Excluding Semiconductors and Computers, U.S. Surplus Falls by $3.7 Billion"
+    },
+    "evt:3e97028b6065": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "South Korea's December exports hit a record $78.9 billion as chips near half"
+    },
+    "evt:ebf465fd7b51": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "SIA applauds major semiconductor manufacturing investments by Samsung and TSMC in Texas"
+    },
+    "evt:0a6eab23bb65": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "Malaysia technology sector remains attractive as global semiconductor upcycle broadens – RHB"
+    },
+    "evt:3e8561d3b87b": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "Immigrants could fill defense workforce gaps, experts say"
+    },
+    "evt:37134b416e8b": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "Why deploying AI in chip factories depends on reliable hardware"
+    },
+    "evt:0a8882e51d69": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "So Long And Thanks For All The MIPs"
+    },
+    "evt:402c1578527c": {
+      "first_seen_week": "2026-W52",
+      "last_seen_week": "2026-W52",
+      "title": "Limiters To An AI Flow"
     }
   }
 }
